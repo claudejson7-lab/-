@@ -1,0 +1,67 @@
+{
+  "addresses": {
+    "bulk_read_ack_control_base": "0xfffffff00ac90118",
+    "bulk_read_ack_data_base": "0xfffffff00ad1d7f0",
+    "bulk_read_control_base": "0xfffffff00ac901e0",
+    "bulk_read_data_base": "0xfffffff00ad1d8ec",
+    "host_vm_info64_control_base": "0xfffffff00ac900f0",
+    "host_vm_info64_data_base": "0xfffffff00ad1d650",
+    "host_vm_info64_size": "0x1a0",
+    "image_size": "0x3fa8000",
+    "scratch_base": "0xfffffff00ad5d000",
+    "scratch_size": "0x3000",
+    "static_kernel_base": "0xfffffff00700c000",
+    "text_exec_base": "0xfffffff00a168000",
+    "text_exec_probe_size": "0x100000",
+    "trace_ring_base": "0xfffffff00af72680",
+    "trace_ring_counter": "0xfffffff00af8a680"
+  },
+  "ane_interface": "com.apple.driver.AppleH11ANEInterface",
+  "build": "24A446",
+  "evidence": {
+    "ane_read_context_planes": [
+      251,
+      252
+    ],
+    "ane_read_context_register": "x19",
+    "ane_read_envelope_link_offset": "0x2718",
+    "ane_read_high_store": "0xfffffff008947c00",
+    "ane_read_low_store": "0xfffffff008947bf8",
+    "ane_read_post_object_link_offset": "0x2710",
+    "ane_read_result_register": "x26",
+    "ane_read_sink_planes": [
+      237,
+      238
+    ],
+    "ane_read_consumer": "0xfffffff0089476e0",
+    "ane_write_consumer": "0xfffffff008948a30",
+    "ane_write_max_sink": "0xfffffff00894a4cc",
+    "ane_write_max_sink_planes": [
+      93,
+      94
+    ],
+    "ane_write_max_saved_register": "x24",
+    "ane_zero_sink": "0xfffffff00894a414 (stur xzr, [x29, #-0x80])",
+    "ane_zero_sink_planes": [
+      105,
+      106
+    ],
+    "bulk_flavor_3_table_index": 7,
+    "bulk_flavor_5_table_index": 2,
+    "graphics_data_base": "0xfffffff00af6dc58",
+    "graphics_data_size": "0x1ca48",
+    "host_stats_signature": "0xfffffff00a1b261c",
+    "host_stats_variant": "umull",
+    "hwx_cpu_subtype": 3,
+    "read_plane_derivation": "inner SP+0xd0+0x2c+plane*4; x26 saved at outer SP+0x200 yields planes 237/238",
+    "scratch_derivation": "final page-aligned 0x3000 bytes of kernel __DATA linker padding; __bss ends 0xfffffff00ad5ccc8 and segment ends 0xfffffff00ad60000",
+    "trace_counter_offset": "0x1ca28",
+    "trace_ring_offset": "0x4a28"
+  },
+  "kernel_sha256": "813be26ab6bd1d8de211904eca413a1a2ebf79989f90c33a48ff0f2fcff99036",
+  "machine": "iPhone12,1",
+  "runtime_validated": false,
+  "schema": 1,
+  "status": "candidate",
+  "templates_validated": false
+}
